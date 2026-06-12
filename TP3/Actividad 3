@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let equipo = prompt("Ingrese el nombre del equipo:");
+
+let prioridad = Number(prompt(
+    "Ingrese el nivel de prioridad:\n" +
+    "1 = Baja\n" +
+    "2 = Media\n" +
+    "3 = Alta"
+));
+
+let mensajePrioridad;
+
+switch (prioridad) {
+    case 1:
+        mensajePrioridad = "La tarea puede programarse para los próximos días.";
+        break;
+
+    case 2:
+        mensajePrioridad = "La tarea debe realizarse esta semana.";
+        break;
+
+    case 3:
+        mensajePrioridad = "La tarea requiere atención inmediata.";
+        break;
+
+    default:
+        alert("Nivel de prioridad no válido.");
+        console.log("Nivel de prioridad no válido.");
+}
+
+if (prioridad >= 1 && prioridad <= 3) {
+
+    let dias = Number(prompt("Ingrese la cantidad de días transcurridos desde que se reportó el problema:"));
+
+    let seguimiento;
+
+    if (dias < 3) {
+        seguimiento = "Seguimiento normal.";
+    } else if (dias >= 3 && dias <= 7) {
+        seguimiento = "Realizar control del estado de la tarea.";
+    } else {
+        seguimiento = "Generar alerta por demora.";
+    }
+
+    let resumen =
+        "Nombre del equipo: " + equipo + "\n" +
+        "Nivel de prioridad: " + prioridad + "\n" +
+        "Mensaje de prioridad: " + mensajePrioridad + "\n" +
+        "Cantidad de días transcurridos: " + dias + "\n" +
+        "Estado de seguimiento: " + seguimiento;
+
+    alert(resumen);
+    console.log(resumen);
+}
+    </script>
+</body>
+</html>

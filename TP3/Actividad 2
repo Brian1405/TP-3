@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let opcion = Number(prompt(
+    "Seleccione un componente:\n" +
+    "1 = Placa madre\n" +
+    "2 = Procesador\n" +
+    "3 = Memoria RAM\n" +
+    "4 = Disco rígido / SSD\n" +
+    "5 = Fuente de poder"
+));
+
+switch(opcion) {
+    case 1:
+        alert("Registrar número de serie y estado general");
+        break;
+
+    case 2:
+        alert("Controlar temperatura durante el funcionamiento");
+        break;
+
+    case 3:
+        alert("Ejecutar una prueba de rendimiento");
+        break;
+
+    case 4:
+        alert("Verificar espacio disponible y estado del almacenamiento");
+        break;
+
+    case 5:
+        alert("Comprobar conexiones eléctricas");
+        break;
+
+    default:
+        alert("Opción no válida");
+}
+    </script>
+</body>
+</html>
